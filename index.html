@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLUIDEX | Explore Static Fluids</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #172554;
+        }
+
+        header {
+            background: #102a56;
+            color: white;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 12px;
+            margin-top: 5px;
+            color: #b9d8ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #dbeafe, #eff6ff);
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            color: #123b73;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .hero button {
+            background: #1677d2;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .content {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .content h2 {
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            color: #1677d2;
+        }
+
+        footer {
+            text-align: center;
+            background: #102a56;
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>FLUIDEX</h1>
+            <p>Explore the World of Static Fluids</p>
+        </div>
+
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#materi">Materi</a>
+            <a href="#aktivitas">Aktivitas</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="beranda">
+        <h2>Welcome to FLUIDEX!</h2>
+        <p>
+            Jelajahi, pahami, dan temukan konsep
+            Fluida Statis melalui pembelajaran interaktif.
+        </p>
+
+        <button onclick="location.href='#materi'">
+            Mulai Belajar
+        </button>
+    </section>
+
+    <section class="content" id="materi">
+        <h2>Jelajahi Materi Fluida Statis</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Tekanan Hidrostatis</h3>
+                <p>Pelajari tekanan zat cair berdasarkan kedalamannya.</p>
+            </div>
+
+            <div class="card">
+                <h3>Hukum Pascal</h3>
+                <p>Kenali prinsip penerusan tekanan dalam fluida.</p>
+            </div>
+
+            <div class="card">
+                <h3>Hukum Archimedes</h3>
+                <p>Eksplorasi gaya apung pada benda di dalam fluida.</p>
+            </div>
+
+            <div class="card">
+                <h3>Fenomena Fluida</h3>
+                <p>Temukan penerapan fluida statis dalam kehidupan.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="aktivitas">
+        FLUIDEX © 2026 | Media Pembelajaran Fisika
+    </footer>
+
+</body>
+</html>
